@@ -1,0 +1,19 @@
+{
+  "name": "里斯本旅行手册 · 详细加密版",
+  "short_name": "里斯本详细版",
+  "description": "两人三天两晚旅行日程、交通和美食",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efe7da",
+  "theme_color": "#31664e",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
